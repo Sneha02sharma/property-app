@@ -1,0 +1,15 @@
+[project]
+name = "property-desk"
+version = "0.1.0"
+description = "Property, Owner, Tenant, and Media Management App"
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.2.2",
+    "requests>=2.31.0",
+]
+
+[tool.flet]
+org = "com.propapp"
+product = "Property Desk"
+company = "Property Desk"
+copyright = "Copyright (C) 2026"
