@@ -50,7 +50,7 @@ def main(page: ft.Page):
 
     def refresh(e=None):
         try:
-            props = requests.get(f"{API}/properties", timeout=10).json()
+            props = requests.get(f"{API}/properties", timeout=(10,75)).json()
         except requests.RequestException as exc:
             return notify(f"API offline: {exc}", ok=False)
 
